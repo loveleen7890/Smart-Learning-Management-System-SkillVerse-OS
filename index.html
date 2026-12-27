@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkillVerse OS — a smart learning management prototype with personalized learning paths, quizzes and progress tracking.">
+  <title>SkillVerse OS | Smart Learning Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">S</div><div><b>SkillVerse</b><small>LEARNING OS</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <button class="nav active" data-page="overview">▦ <span>Overview</span></button>
+    <button class="nav" data-page="roadmap">⌘ <span>Learning roadmap</span></button>
+    <button class="nav" data-page="practice">✎ <span>Quick practice</span></button>
+    <button class="nav" data-page="resources">▤ <span>Resources</span></button>
+    <div class="sidebar-bottom"><div class="avatar">L</div><div><b>Learner account</b><small>Student workspace</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow">MONDAY, YOUR LEARNING SPACE</span><h1 id="page-title">Good afternoon, learner <span>✦</span></h1></div><div class="top-actions"><span class="status-dot">● All progress saved locally</span><button class="icon-btn" aria-label="Notifications">♧</button></div></header>
+    <section id="overview" class="page active">
+      <div class="hero"><div><span class="pill">YOUR PERSONAL LEARNING COMPANION</span><h2>Small steps.<br><em>Big progress.</em></h2><p>Build skills with a clear path, focused practice, and progress you can actually see.</p><button class="primary" data-go="roadmap">Continue learning <b>→</b></button></div><div class="hero-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="book">✧<small>LEARN<br>BY DOING</small></div><div class="floating f1">01 <small>LEARN</small></div><div class="floating f2">02 <small>PRACTISE</small></div><div class="floating f3">03 <small>GROW</small></div></div></div>
+      <div class="section-heading"><div><span class="eyebrow">AT A GLANCE</span><h2>Your learning snapshot</h2></div><span class="muted">Updated as you learn</span></div>
+      <div class="stats"><article class="stat"><span class="stat-icon purple">◈</span><small>Learning progress</small><strong id="progress-stat">0%</strong><div class="mini-track"><i id="progress-bar"></i></div></article><article class="stat"><span class="stat-icon orange">◎</span><small>Topics completed</small><strong id="completed-stat">0 <small>/ 6</small></strong><span class="muted">Keep your momentum going</span></article><article class="stat"><span class="stat-icon green">✧</span><small>Practice score</small><strong id="score-stat">—</strong><span class="muted">Take a quick practice quiz</span></article></div>
+      <div class="section-heading"><div><span class="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h2>Recommended for you</h2></div><button class="text-btn" data-go="roadmap">View roadmap →</button></div>
+      <div class="course-grid"><article class="course-card"><div class="course-top purple-bg"><span>CS FOUNDATIONS</span><b>01</b></div><h3>Programming fundamentals</h3><p>Understand variables, conditions, loops and functions.</p><div class="course-foot"><span>6 learning steps</span><button class="round-btn" data-go="roadmap">→</button></div></article><article class="course-card"><div class="course-top peach-bg"><span>PROBLEM SOLVING</span><b>02</b></div><h3>Data structures</h3><p>Explore arrays, stacks, queues and linked lists.</p><div class="course-foot"><span>Build core concepts</span><button class="round-btn" data-go="roadmap">→</button></div></article><article class="course-card"><div class="course-top mint-bg"><span>CAREER READY</span><b>03</b></div><h3>Project-based learning</h3><p>Turn your knowledge into practical mini projects.</p><div class="course-foot"><span>Learn by building</span><button class="round-btn" data-go="resources">→</button></div></article></div>
+    </section>
+    <section id="roadmap" class="page">
+      <div class="section-heading"><div><span class="eyebrow">YOUR PERSONALIZED PATH</span><h2>Computer science roadmap</h2><p class="muted">Mark each topic complete as you learn. Your dashboard updates automatically.</p></div><span class="pill">BEGINNER → CONFIDENT</span></div>
+      <div class="roadmap" id="roadmap-list"></div>
+    </section>
+    <section id="practice" class="page">
+      <div class="section-heading"><div><span class="eyebrow">CHECK YOUR UNDERSTANDING</span><h2>Quick practice</h2><p class="muted">A short knowledge check on programming fundamentals.</p></div><span class="pill">5 QUESTIONS</span></div>
+      <div class="quiz-card" id="quiz"><div class="quiz-progress"><span id="question-count">QUESTION 1 OF 5</span><span id="quiz-percent">20%</span></div><div class="mini-track"><i id="quiz-bar" style="width:20%"></i></div><h3 id="question"></h3><div id="answers" class="answers"></div><p id="feedback" class="feedback" aria-live="polite"></p><button id="next-question" class="primary" disabled>Next question →</button></div>
+    </section>
+    <section id="resources" class="page">
+      <div class="section-heading"><div><span class="eyebrow">KEEP EXPLORING</span><h2>Learning resources</h2><p class="muted">A starter library to support your learning journey.</p></div></div>
+      <div class="resource-grid">
+        <article class="resource"><span class="resource-icon purple">▣</span><div><h3>MDN Web Docs</h3><p>Reference material for HTML, CSS and JavaScript.</p><a href="https://developer.mozilla.org/" target="_blank" rel="noopener">Explore documentation ↗</a></div></article>
+        <article class="resource"><span class="resource-icon orange">⌘</span><div><h3>freeCodeCamp</h3><p>Interactive coding lessons and practice projects.</p><a href="https://www.freecodecamp.org/learn/" target="_blank" rel="noopener">Start practising ↗</a></div></article>
+        <article class="resource"><span class="resource-icon green">◉</span><div><h3>CS50 by Harvard</h3><p>An introduction to computer science and programming.</p><a href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener">View course ↗</a></div></article>
+      </div>
+    </section>
+    <footer>SKILLVERSE OS <span>·</span> A student-built learning prototype <span>·</span> Your progress stays in this browser</footer>
+  </main>
+  <script src="script.js"></script>
+</body></html>
